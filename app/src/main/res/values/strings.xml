@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carpark</string>
+
+    <string name="tab_home">Home</string>
+    <string name="tab_setup">Setup</string>
+    <string name="tab_history">History</string>
+
+    <!-- Notification channels -->
+    <string name="channel_alarm">Parking alarm</string>
+    <string name="channel_alarm_desc">Loud alarm when your car is still parked and the ticket is about to run out.</string>
+    <string name="channel_reminder">Parking reminders</string>
+    <string name="channel_reminder_desc">Heads-up before the loud alarm.</string>
+    <string name="channel_status">Parking status</string>
+    <string name="channel_park">Did you just park?</string>
+
+    <!-- Actions -->
+    <string name="action_pay_sms">Pay 1 more hour (SMS)</string>
+    <string name="action_open_app">Open %1$s</string>
+    <string name="action_paid_1h">I paid +1 h</string>
+    <string name="action_paid_2h">I paid +2 h</string>
+    <string name="action_left">I\'ve left</string>
+    <string name="action_snooze">Snooze 1 min</string>
+    <string name="action_find_car">Walk to my car</string>
+    <string name="action_still_here">My car is still parked</string>
+    <string name="action_start_1h">Start 1 h</string>
+    <string name="action_start_2h">Start 2 h</string>
+    <string name="action_not_parking">Not parking</string>
+    <string name="action_stop">Stop</string>
+
+    <!-- Status / alerts -->
+    <string name="status_title">Parked · %1$s</string>
+    <string name="status_text">Paid until %1$s · we\'ll only ring if your car is still here</string>
+    <string name="alert_pay_title">Parking ends in %1$d min. Your car is still parked</string>
+    <string name="alert_pay_body">Pay before %1$s to avoid a fine.</string>
+    <string name="alert_move_title">Max stay reached at %1$s</string>
+    <string name="alert_move_body">This zone doesn\'t allow a longer stay. Move your car to avoid a fine.</string>
+    <string name="alert_resume_title">Paid parking starts again at %1$s</string>
+    <string name="alarm_pay_title">Your car is still parked!</string>
+    <string name="alarm_move_title">Time to move your car!</string>
+    <string name="alarm_test_title">Test alarm</string>
+    <string name="alarm_test_body">This is how the parking alarm sounds. Tap any button to stop it.</string>
+    <string name="info_drove_away_title">You drove away</string>
+    <string name="info_drove_away_text">Parking reminders stopped. Nothing to pay.</string>
+    <string name="park_prompt_title">Did you just park?</string>
+    <string name="park_prompt_text">Start a reminder for zone %1$s. We\'ll stay quiet if you leave before it ends.</string>
+
+    <!-- Home -->
+    <string name="setup_needed_title">Finish setup</string>
+    <string name="setup_needed_text">Add your plate and allow alerts so we can wake you up before a fine.</string>
+    <string name="parked_in">%1$s · %2$s</string>
+    <string name="time_up">Time\'s up</string>
+    <string name="paid_until">Paid until %1$s</string>
+    <string name="presence_parked">Car still parked</string>
+    <string name="presence_left">Looks like you drove away</string>
+    <string name="presence_unsure">Not sure. We\'ll remind you to be safe</string>
+    <string name="start_title">Start parking</string>
+    <string name="zone_code_label">Zone code on the sign</string>
+    <string name="zone_code_help">e.g. 317A. The letter sets the price and the max stay.</string>
+    <string name="zone_standard">Standard</string>
+    <string name="zone_premium">Premium</string>
+    <string name="zone_yellow">Yellow sign</string>
+    <string name="zone_blue">Blue sign</string>
+    <string name="zone_optional_label">Zone / bay code (optional)</string>
+    <string name="hours_label">Hours</string>
+    <string name="free_now">Parking is free here right now. We\'ll remind you before paid time starts if you\'re still parked.</string>
+    <string name="max_stay">Max stay here: %1$d h</string>
+    <string name="start_pay_sms">Pay by SMS (%1$s) and start</string>
+    <string name="start_already_paid">I paid another way. Start the timer</string>
+    <string name="sms_preview">SMS: %1$s</string>
+    <string name="add_plate_first">Add your plate in Setup first.</string>
+    <string name="no_sms_app">No SMS app found.</string>
+    <string name="no_payment_app">Choose your parking app in Setup.</string>
+    <string name="savings_title">Fines avoided</string>
+    <string name="savings_text">%1$d fines avoided · about AED %2$d saved</string>
+    <string name="savings_auto">%1$d sessions ended automatically when you drove away</string>
+
+    <!-- Setup -->
+    <string name="perm_title">Permissions</string>
+    <string name="perm_why">Needed to tell whether your car is still parked. Everything stays on your phone.</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_location">Precise location (where you parked)</string>
+    <string name="perm_background_location">Location \"Allow all the time\" (did the car move?)</string>
+    <string name="perm_activity">Physical activity (driving vs walking)</string>
+    <string name="perm_bluetooth">Nearby devices (car Bluetooth)</string>
+    <string name="perm_exact_alarm">Alarms on time</string>
+    <string name="perm_full_screen">Full-screen alarm over lock screen</string>
+    <string name="perm_battery">No battery restrictions</string>
+    <string name="allow">Allow</string>
+    <string name="vehicle_title">Your plate</string>
+    <string name="plate_code">Code</string>
+    <string name="plate_number">Number</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="cancel">Cancel</string>
+    <string name="remove">Remove</string>
+    <string name="bt_title">Your car\'s Bluetooth</string>
+    <string name="bt_why">The best signal: when your phone reconnects to the car, you\'re driving it. Pick your car stereo.</string>
+    <string name="bt_none">No paired devices found (allow Nearby devices first).</string>
+    <string name="bt_no_car">My car has no Bluetooth</string>
+    <string name="payapp_title">Your parking app</string>
+    <string name="payapp_why">The alarm can open the app you pay with (Parkin, Darb, RTA …).</string>
+    <string name="payapp_none">None. SMS only</string>
+    <string name="payapp_choose">Choose app</string>
+    <string name="alerts_title">Alerts</string>
+    <string name="alerts_gentle">Heads-up notification before expiry</string>
+    <string name="alerts_loud">Loud alarm before expiry</string>
+    <string name="alerts_detect">Ask \"did you just park?\" when I leave the car</string>
+    <string name="alerts_strict">Strict mode (only stay silent when sure you left)</string>
+    <string name="alerts_test">Test the alarm</string>
+    <string name="holidays_title">Public holidays (free parking)</string>
+    <string name="holidays_why">1 Jan and 2–3 Dec are built in. Add Eid and other announced holidays.</string>
+    <string name="holidays_add">Add holiday</string>
+    <string name="privacy_note">Privacy: no account, no server. Your location and history never leave this phone.</string>
+
+    <!-- History -->
+    <string name="history_empty">No parking sessions yet.</string>
+    <string name="history_line">%1$s · %2$d extensions · %3$s</string>
+    <string name="history_saved">Alarm saved you %1$d time(s)</string>
+    <string name="end_drove">drove away (auto)</string>
+    <string name="end_user">you ended it</string>
+    <string name="end_free">free time</string>
+    <string name="end_expired">expired</string>
+</resources>
